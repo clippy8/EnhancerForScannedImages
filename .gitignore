@@ -1,0 +1,23 @@
+# CLion / CMake
+cmake-build-*/
+build/
+CMakeFiles/
+CMakeCache.txt
+Testing/
+CTestTestfile.cmake
+compile_commands.json
+*.cmake
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
